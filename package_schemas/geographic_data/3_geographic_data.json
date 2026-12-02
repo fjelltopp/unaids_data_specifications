@@ -68,12 +68,6 @@
             "validators": "email_validator ignore_missing"
         },
         {
-            "label": "Data Type",
-            "field_name": "type_name",
-            "preset": "hidden_value",
-            "field_value": "Geographic Data"
-        },
-        {
             "field_name": "org_to_allow_transfer_to",
             "preset": "org_to_allow_transfer_to"
         },

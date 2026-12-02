@@ -98,14 +98,6 @@
       "display_group": "Naomi Data Package"
     },    
     {
-      "label": "Data Type",
-      "field_name": "type_name",
-      "preset": "hidden_value",
-      "field_value": "Naomi Data",
-      "validators": "unique_combination",
-      "display_group": "Naomi Inputs and Outputs"
-    },
-    {
       "field_name": "org_to_allow_transfer_to",
       "preset": "org_to_allow_transfer_to",
       "display_group": "Naomi Data Package"
