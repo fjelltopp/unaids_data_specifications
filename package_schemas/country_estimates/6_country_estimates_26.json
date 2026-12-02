@@ -98,14 +98,6 @@
       "display_group": "HIV Estimates 2026"
     },
     {
-      "label": "Data Type",
-      "field_name": "type_name",
-      "preset": "hidden_value",
-      "field_value": "Country Estimates",
-      "validators": "unique_combination",
-      "display_group": "HIV Estimates 2026"
-    },
-    {
       "field_name": "org_to_allow_transfer_to",
       "preset": "org_to_allow_transfer_to",
       "display_group": "HIV Estimates 2026"
